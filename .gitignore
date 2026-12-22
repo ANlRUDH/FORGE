@@ -1,0 +1,25 @@
+# Gradle & Kotlin caches
+.gradle/
+.kotlin/
+build/
+app/build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Local environment & signing
+local.properties
+*.jks
+*.keystore
+
+# Compiled outputs & pulled user data
+*.apk
+*.aab
+logs/
+
+# IDE & OS
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+*.log

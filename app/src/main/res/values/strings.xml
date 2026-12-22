@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">FORGE</string>
+    <string name="timer_channel_name">Workout &amp; Rest Timers</string>
+    <string name="timer_channel_desc">Live countdown for rest periods and treadmill intervals</string>
+    <string name="music_channel_name">Workout Music Radio</string>
+    <string name="music_channel_desc">Continuous 24/7 ad-free gym radio and offline workout mixes</string>
+</resources>
